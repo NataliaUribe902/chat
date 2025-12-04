@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="icon" href="data:" />
+    <link rel="stylesheet" href="pet.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-UH1j8EY2eh2blabla..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="containerBig">
+      <div class="userProfile">
+        <div class="userProfile_img">
+          <img
+            src="https://media.istockphoto.com/id/1326417862/es/foto/mujer-joven-riendo-mientras-se-relaja-en-casa.jpg?s=612x612&w=0&k=20&c=BQHE9M8b6hixE_TB1XzuvxobnyD4ylKMTprVbrhPxOU="
+            alt=""
+          />
+        </div>
+        <div class="userProfile_info">
+          <p class="userProfile_chat">Chat with</p>
+          <p class="userProfile_name">Jessica Smith</p>
+        </div>
+        <div class="userProfile_buttons">
+          <button class="userProfile_button-menu">
+            <i class="fa-solid fa-heart"></i>
+          </button>
+          <button class="userProfile_button-close">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+      </div>
+      <div class="online">
+        <p class="online_text">We are online!</p>
+      </div>
+      <div class="container1"></div>
+      <div class="container2"></div>
+      <template id="template1">
+        <div class="card user1">
+          <p class="cardText">
+            Hola, como estas! Escribo para recordarte sobre nuestra cita de
+            mañana👩🏻‍💻
+          </p>
+          <p class="cardUser"></p>
+        </div>
+      </template>
+      <template id="template2">
+        <div class="card user2">
+          <p class="cardText">
+            Claro que si, confirmo que ahi estare✅ Enviame la direccion para
+            confirmarla con mi manager.
+          </p>
+        </div>
+      </template>
+      <template id="template3">
+        <form class="input">
+          <input
+            autocomplete="off"
+            type="text"
+            placeholder="Hit the buttons to respond"
+            class="inputText"
+            name="text"
+          />
+          <button type="submit" class="send">
+            <i class="fa-solid fa-envelope-circle-check"></i>
+          </button>
+        </form>
+      </template>
+      <div class="icons">
+        <button class="icons_buttons"><i class="fa-solid fa-link"></i></button>
+        <button class="icons_buttons"><i class="fa-solid fa-image"></i></button>
+        <button class="icons_buttons">
+          <i class="fa-solid fa-microphone"></i>
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="./pages/index.js"></script>
+  </body>
+</html>
