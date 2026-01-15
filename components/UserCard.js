@@ -8,7 +8,6 @@ export default class UserCard extends Card {
   generateCard() {
     this.element = super.copyTemplate();
     this.element.querySelector(".cardText").textContent = this.text;
-
     return this.element;
   }
 }
